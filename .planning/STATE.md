@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Completed 01-foundation-02-PLAN.md
-last_updated: "2026-03-16T09:25:35.766Z"
+stopped_at: Completed 01-foundation-04-PLAN.md
+last_updated: "2026-03-16T09:36:16.274Z"
 last_activity: 2026-03-15 — Roadmap created, ready to begin Phase 1 planning
 progress:
   total_phases: 5
-  completed_phases: 0
+  completed_phases: 1
   total_plans: 4
-  completed_plans: 2
+  completed_plans: 4
   percent: 0
 ---
 
@@ -52,6 +52,7 @@ Progress: [░░░░░░░░░░] 0%
 *Updated after each plan completion*
 | Phase 01-foundation P01 | 12 | 3 tasks | 8 files |
 | Phase 01-foundation P02 | 3 | 2 tasks | 8 files |
+| Phase 01-foundation P04 | 5 | 2 tasks | 6 files |
 
 ## Accumulated Context
 
@@ -71,6 +72,8 @@ Recent decisions affecting current work:
 - [Phase 01-foundation]: elysia path alias in tsconfig.json: forces TypeScript to use frontend elysia node_modules for cross-repo type resolution, avoiding incompatible declaration errors
 - [Phase 01-foundation]: export type App in backend index.ts: enables Eden Treaty cross-repo type inference via @backend/index path alias
 - [Phase 01-foundation]: flashshell-cart localStorage key: Zustand cart persistence key for consumer panel cart state
+- [Phase 01-foundation]: proxy.ts dynamic import in try/catch: falls through to next() if backend auth unavailable
+- [Phase 01-foundation]: WebSocket mock in vitest must use named constructor function with static constants (not arrow fn)
 
 ### Pending Todos
 
@@ -85,6 +88,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T09:25:35.764Z
-Stopped at: Completed 01-foundation-02-PLAN.md
+Last session: 2026-03-16T09:36:16.272Z
+Stopped at: Completed 01-foundation-04-PLAN.md
 Resume file: None

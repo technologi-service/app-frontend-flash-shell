@@ -12,7 +12,7 @@ Five phases deliver a unified multi-actor frontend: first the type-safe foundati
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation** - Type-safe API client, auth routing, Route Groups, shared infrastructure
+- [x] **Phase 1: Foundation** - Type-safe API client, auth routing, Route Groups, shared infrastructure (completed 2026-03-16)
 - [ ] **Phase 2: Consumer Panel** - Menu browsing, persistent cart, order placement, real-time order tracking
 - [ ] **Phase 3: Kitchen KDS Panel** - Real-time order queue, state transitions, alerts, high-density dark UI
 - [ ] **Phase 4: Delivery Panel** - Assigned orders, GPS transmission, status updates, navigation deep-links
@@ -89,7 +89,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 2/4 | In Progress|  |
+| 1. Foundation | 4/4 | Complete   | 2026-03-16 |
 | 2. Consumer Panel | 0/TBD | Not started | - |
 | 3. Kitchen KDS Panel | 0/TBD | Not started | - |
 | 4. Delivery Panel | 0/TBD | Not started | - |
