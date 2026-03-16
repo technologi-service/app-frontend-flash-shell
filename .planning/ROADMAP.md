@@ -30,7 +30,12 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Shadcn/UI Button, Dialog, and Sheet components render without errors in the browser on Tailwind 4
   4. A WebSocket hook mounted and unmounted in React StrictMode shows exactly one connection in DevTools (no leak)
   5. Environment variables for backend URL and WebSocket URL are configured and readable in both local dev and a Vercel preview deploy
-**Plans**: TBD
+**Plans**: 4 plans
+Plans:
+- [ ] 01-01-PLAN.md — Project scaffold: tsconfig path aliases, vitest test infrastructure, env vars
+- [ ] 01-02-PLAN.md — Eden Treaty API client, Better Auth client, Zustand stores
+- [ ] 01-03-PLAN.md — Shadcn/UI on Tailwind 4, Route Group scaffold with isolated layouts
+- [ ] 01-04-PLAN.md — proxy.ts auth routing, useWebSocket hook, login page
 
 ### Phase 2: Consumer Panel
 **Goal**: A consumer can browse the menu, build a cart that survives a page refresh, place an order, and watch its status update in real time without polling
@@ -84,7 +89,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/TBD | Not started | - |
+| 1. Foundation | 0/4 | Not started | - |
 | 2. Consumer Panel | 0/TBD | Not started | - |
 | 3. Kitchen KDS Panel | 0/TBD | Not started | - |
 | 4. Delivery Panel | 0/TBD | Not started | - |
