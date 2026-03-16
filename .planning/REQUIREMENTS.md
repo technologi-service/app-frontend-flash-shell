@@ -15,7 +15,7 @@
 - [ ] **FOUND-04**: Los Route Groups `(consumer)`, `(kitchen)`, `(delivery)` y `(admin)` están scaffoldeados con layouts y `<Providers>` aislados por actor
 - [ ] **FOUND-05**: Shadcn/UI está instalado correctamente sobre Tailwind 4 (canary CLI) y los componentes base renderizan sin errores
 - [ ] **FOUND-06**: El patrón de hook WebSocket base está establecido con cleanup correcto en `useEffect` (sin memory leaks)
-- [ ] **FOUND-07**: Las variables de entorno para la URL del backend y WebSocket están configuradas para desarrollo y producción en Vercel
+- [x] **FOUND-07**: Las variables de entorno para la URL del backend y WebSocket están configuradas para desarrollo y producción en Vercel
 
 ### Consumer Panel
 
@@ -92,7 +92,7 @@
 | FOUND-04 | Phase 1 | Pending |
 | FOUND-05 | Phase 1 | Pending |
 | FOUND-06 | Phase 1 | Pending |
-| FOUND-07 | Phase 1 | Pending |
+| FOUND-07 | Phase 1 | Complete |
 | CONS-01 | Phase 2 | Pending |
 | CONS-02 | Phase 2 | Pending |
 | CONS-03 | Phase 2 | Pending |

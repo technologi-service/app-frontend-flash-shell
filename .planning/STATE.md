@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Phase 1 UI-SPEC approved
-last_updated: "2026-03-16T08:05:31.009Z"
+stopped_at: Completed 01-foundation-01-PLAN.md
+last_updated: "2026-03-16T09:19:03.821Z"
 last_activity: 2026-03-15 — Roadmap created, ready to begin Phase 1 planning
 progress:
   total_phases: 5
   completed_phases: 0
-  total_plans: 0
-  completed_plans: 0
+  total_plans: 4
+  completed_plans: 1
   percent: 0
 ---
 
@@ -50,6 +50,7 @@ Progress: [░░░░░░░░░░] 0%
 - Trend: -
 
 *Updated after each plan completion*
+| Phase 01-foundation P01 | 12 | 3 tasks | 8 files |
 
 ## Accumulated Context
 
@@ -63,6 +64,9 @@ Recent decisions affecting current work:
 - Zustand over Redux/Context: lightweight state sufficient for cart and session
 - Server Components for menu: SEO and instant load, no JS required for catalog
 - Shadcn/UI as component base: headless components copied to repo, maximum Tailwind 4 control
+- [Phase 01-foundation]: Port 3001 for backend: Next.js dev server claims 3000, backend must use 3001 to avoid conflict
+- [Phase 01-foundation]: passWithNoTests: true in vitest.config.ts: vitest 4.x exits code 1 with no test files by default
+- [Phase 01-foundation]: .gitignore !.env.example negation: .env* glob too broad, suppresses example file needed for developer onboarding
 
 ### Pending Todos
 
@@ -77,6 +81,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T08:05:31.005Z
-Stopped at: Phase 1 UI-SPEC approved
-Resume file: .planning/phases/01-foundation/01-UI-SPEC.md
+Last session: 2026-03-16T09:19:03.819Z
+Stopped at: Completed 01-foundation-01-PLAN.md
+Resume file: None
