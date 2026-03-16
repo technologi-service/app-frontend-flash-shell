@@ -20,7 +20,9 @@
     ],
     "paths": {
       "@/*": ["./src/*"],
-      "@backend/*": ["../app-api-flashshell/src/*"]
+      "@backend/*": ["../app-api-flashshell/src/*"],
+      "elysia": ["./node_modules/elysia/dist/index.d.ts"],
+      "elysia/*": ["./node_modules/elysia/dist/*"]
     }
   },
   "include": [
