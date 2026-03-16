@@ -19,7 +19,8 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./src/*"],
+      "@backend/*": ["../app-api-flashshell/src/*"]
     }
   },
   "include": [
