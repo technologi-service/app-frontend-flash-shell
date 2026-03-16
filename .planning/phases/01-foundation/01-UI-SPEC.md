@@ -49,14 +49,17 @@ Exceptions:
 
 ## Typography
 
-Phase 1 user-facing surface is the `/login` page only. Four roles defined for the full design system; all panels inherit these.
+Phase 1 user-facing surface is the `/login` page only. Three roles defined; Display is deferred to Phase 2+.
 
 | Role | Size | Weight | Line Height | Usage |
 |------|------|--------|-------------|-------|
-| Body | 16px | 400 (regular) | 1.5 | Form labels, helper text, body copy |
-| Label | 14px | 500 (medium) | 1.4 | Input labels, small badges, captions |
+| Body | 16px | 400 (regular) | 1.5 | Form labels, helper text, body copy, input labels, small captions |
 | Heading | 24px | 600 (semibold) | 1.2 | Page headings, login card title ("Iniciar sesión") |
-| Display | 32px | 700 (bold) | 1.1 | Not used in Phase 1 — reserved for Phase 2+ hero elements |
+| Display | 32px | 600 (semibold) | 1.1 | Not used in Phase 1 — reserved for Phase 2+ hero elements |
+
+**Weight scale: exactly 2 weights — 400 (regular) and 600 (semibold).**
+- Label-sized text (14px) uses weight 400. Size differentiates it from Body, not weight.
+- Display (32px) uses weight 600, same as Heading.
 
 Font stack: `var(--font-geist-sans)` as primary sans-serif. Monospace (`var(--font-geist-mono)`) for any code or technical output surfaces only.
 
@@ -77,6 +80,8 @@ Accent reserved for (explicit list):
 1. Primary submit button on `/login` form ("Iniciar sesión")
 2. Focus ring on form inputs (2px ring, offset 2px)
 3. Active navigation state in Route Group shells (Phase 1 scaffold only)
+
+**Focal point:** The accent-filled "Iniciar sesión" submit button is the dominant visual anchor on the login page. It is the only filled element on the card; all other interactive elements (inputs, show/hide toggle) use outline or ghost styling to keep hierarchy unambiguous.
 
 Note: shadcn CSS variables (`--primary`, `--secondary`, `--destructive`, etc.) map to these zinc values after init. Do not hard-code hex values in components — always use shadcn semantic tokens.
 
@@ -157,6 +162,7 @@ No third-party registries declared for Phase 1.
 - Minimum touch target: 44px height on all interactive elements.
 - Color contrast: zinc-900 on zinc-50 background = 16.7:1 (exceeds WCAG AA 4.5:1).
 - Focus indicators: 2px ring offset 2px using `ring-zinc-900` (light) / `ring-zinc-50` (dark).
+- Password show/hide toggle: `aria-label="Mostrar contraseña"` when password is hidden; `aria-label="Ocultar contraseña"` when password is visible. Icon-only button requires this label for screen reader users.
 
 ---
 
