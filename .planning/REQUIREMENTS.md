@@ -11,10 +11,10 @@
 
 - [x] **FOUND-01**: El cliente Eden Treaty está configurado en `src/lib/api.ts` con el tipo `App` del backend Elysia importado
 - [x] **FOUND-02**: El tipo compartido con el backend produce errores de compilación si se accede a rutas o campos inexistentes (smoke test)
-- [ ] **FOUND-03**: El auth routing via `proxy.ts` / `middleware.ts` decodifica el JWT y redirige al Route Group correcto según el rol del usuario
+- [x] **FOUND-03**: El auth routing via `proxy.ts` / `middleware.ts` decodifica el JWT y redirige al Route Group correcto según el rol del usuario
 - [ ] **FOUND-04**: Los Route Groups `(consumer)`, `(kitchen)`, `(delivery)` y `(admin)` están scaffoldeados con layouts y `<Providers>` aislados por actor
 - [ ] **FOUND-05**: Shadcn/UI está instalado correctamente sobre Tailwind 4 (canary CLI) y los componentes base renderizan sin errores
-- [ ] **FOUND-06**: El patrón de hook WebSocket base está establecido con cleanup correcto en `useEffect` (sin memory leaks)
+- [x] **FOUND-06**: El patrón de hook WebSocket base está establecido con cleanup correcto en `useEffect` (sin memory leaks)
 - [x] **FOUND-07**: Las variables de entorno para la URL del backend y WebSocket están configuradas para desarrollo y producción en Vercel
 
 ### Consumer Panel
@@ -88,10 +88,10 @@
 |-------------|-------|--------|
 | FOUND-01 | Phase 1 | Complete |
 | FOUND-02 | Phase 1 | Complete |
-| FOUND-03 | Phase 1 | Pending |
+| FOUND-03 | Phase 1 | Complete |
 | FOUND-04 | Phase 1 | Pending |
 | FOUND-05 | Phase 1 | Pending |
-| FOUND-06 | Phase 1 | Pending |
+| FOUND-06 | Phase 1 | Complete |
 | FOUND-07 | Phase 1 | Complete |
 | CONS-01 | Phase 2 | Pending |
 | CONS-02 | Phase 2 | Pending |
