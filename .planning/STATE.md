@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Completed 01-foundation-01-PLAN.md
-last_updated: "2026-03-16T09:19:03.821Z"
+stopped_at: Completed 01-foundation-02-PLAN.md
+last_updated: "2026-03-16T09:25:35.766Z"
 last_activity: 2026-03-15 — Roadmap created, ready to begin Phase 1 planning
 progress:
   total_phases: 5
   completed_phases: 0
   total_plans: 4
-  completed_plans: 1
+  completed_plans: 2
   percent: 0
 ---
 
@@ -51,6 +51,7 @@ Progress: [░░░░░░░░░░] 0%
 
 *Updated after each plan completion*
 | Phase 01-foundation P01 | 12 | 3 tasks | 8 files |
+| Phase 01-foundation P02 | 3 | 2 tasks | 8 files |
 
 ## Accumulated Context
 
@@ -67,6 +68,9 @@ Recent decisions affecting current work:
 - [Phase 01-foundation]: Port 3001 for backend: Next.js dev server claims 3000, backend must use 3001 to avoid conflict
 - [Phase 01-foundation]: passWithNoTests: true in vitest.config.ts: vitest 4.x exits code 1 with no test files by default
 - [Phase 01-foundation]: .gitignore !.env.example negation: .env* glob too broad, suppresses example file needed for developer onboarding
+- [Phase 01-foundation]: elysia path alias in tsconfig.json: forces TypeScript to use frontend elysia node_modules for cross-repo type resolution, avoiding incompatible declaration errors
+- [Phase 01-foundation]: export type App in backend index.ts: enables Eden Treaty cross-repo type inference via @backend/index path alias
+- [Phase 01-foundation]: flashshell-cart localStorage key: Zustand cart persistence key for consumer panel cart state
 
 ### Pending Todos
 
@@ -81,6 +85,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T09:19:03.819Z
-Stopped at: Completed 01-foundation-01-PLAN.md
+Last session: 2026-03-16T09:25:35.764Z
+Stopped at: Completed 01-foundation-02-PLAN.md
 Resume file: None

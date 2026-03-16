@@ -9,8 +9,8 @@
 
 ### Foundation
 
-- [ ] **FOUND-01**: El cliente Eden Treaty está configurado en `src/lib/api.ts` con el tipo `App` del backend Elysia importado
-- [ ] **FOUND-02**: El tipo compartido con el backend produce errores de compilación si se accede a rutas o campos inexistentes (smoke test)
+- [x] **FOUND-01**: El cliente Eden Treaty está configurado en `src/lib/api.ts` con el tipo `App` del backend Elysia importado
+- [x] **FOUND-02**: El tipo compartido con el backend produce errores de compilación si se accede a rutas o campos inexistentes (smoke test)
 - [ ] **FOUND-03**: El auth routing via `proxy.ts` / `middleware.ts` decodifica el JWT y redirige al Route Group correcto según el rol del usuario
 - [ ] **FOUND-04**: Los Route Groups `(consumer)`, `(kitchen)`, `(delivery)` y `(admin)` están scaffoldeados con layouts y `<Providers>` aislados por actor
 - [ ] **FOUND-05**: Shadcn/UI está instalado correctamente sobre Tailwind 4 (canary CLI) y los componentes base renderizan sin errores
@@ -86,8 +86,8 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| FOUND-01 | Phase 1 | Pending |
-| FOUND-02 | Phase 1 | Pending |
+| FOUND-01 | Phase 1 | Complete |
+| FOUND-02 | Phase 1 | Complete |
 | FOUND-03 | Phase 1 | Pending |
 | FOUND-04 | Phase 1 | Pending |
 | FOUND-05 | Phase 1 | Pending |
